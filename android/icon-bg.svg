@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04133F"/><stop offset=".55" stop-color="#0F4FA8"/><stop offset=".8" stop-color="#46A6EE"/></linearGradient>
+<linearGradient id="or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC21A"/><stop offset="1" stop-color="#F0480C"/></linearGradient>
+</defs>
+<rect width="432" height="432" fill="url(#sky)"/>
+<g fill="#8FD0FF" opacity=".16"><path d="M-20 150L330 -20h50L-20 190z"/><path d="M60 210L452 20v30L60 230z"/><path d="M-20 70L170 -20h20L-20 85z"/></g>
+<g transform="translate(0 -38)"><g fill="#061B4F">
+<path d="M60 340V205h34v-22h30v32h22v125z"/><path d="M262 340V190h28v-26h34v44h26v-30h34v162z"/>
+<path d="M186 300c14-22 20-60 23-130h-4v-8h5l2-34h4l2 34h5v8h-4c3 70 9 108 23 130h-14c-3-12-8-18-14-18s-11 6-14 18z"/>
+</g>
+<g fill="#FFD34D"><path d="M70 218h6v8h-6zM82 218h6v8h-6zM70 236h6v8h-6zM102 196h6v8h-6zM114 214h6v8h-6zM102 232h6v8h-6zM298 178h6v8h-6zM310 196h6v8h-6zM298 214h6v8h-6zM272 206h6v8h-6zM360 192h6v8h-6zM372 210h6v8h-6zM330 222h6v8h-6z"/></g></g>
+<path d="M-10 322Q200 262 442 262V442H-10z" fill="url(#or)"/>
+<path d="M-10 330Q200 272 442 270v12Q200 284 -10 348z" fill="#FFE27A"/>
+</svg>

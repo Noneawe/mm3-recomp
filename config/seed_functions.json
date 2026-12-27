@@ -1,0 +1,606 @@
+[
+ {
+  "start": "0x00018F0D",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00021445",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000252AF",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00030009",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00043A00",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0006726A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0007D5B2",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0008EDFC",
+  "note": "pointer from .rdata 0x003652BC"
+ },
+ {
+  "start": "0x000912F8",
+  "note": "pointer from .rdata 0x00364428"
+ },
+ {
+  "start": "0x0009B4E2",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0009C7BE",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000ADFB6",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000ADFE1",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000B1440",
+  "note": "pointer from D3DX 0x0026757D"
+ },
+ {
+  "start": "0x000B93EE",
+  "note": "pointer from .rdata 0x00366FD8"
+ },
+ {
+  "start": "0x000C019F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C0840",
+  "note": "pointer from .text 0x001B9471"
+ },
+ {
+  "start": "0x000C179A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C2AE9",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C2DFF",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C46C8",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C4E27",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C4E4B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000C6992",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000DA060",
+  "note": "pointer from .rdata 0x003671DC"
+ },
+ {
+  "start": "0x000F3DB0",
+  "note": "pointer from .text 0x0014EA64"
+ },
+ {
+  "start": "0x000FB8FF",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000FB92B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000FBD68",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x000FBD94",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00102096",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001022FB",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00104D69",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001054C8",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010744E",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00109367",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010AA9F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010C86F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010C9D3",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010C9FB",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010CB12",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010CB26",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010CB3A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010CB4A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0010DD80",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0011156F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00112CEB",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00112E1A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0011356D",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00114997",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001236EC",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0012C5A6",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0012CE83",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0012DDCC",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0012E665",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00130516",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00132E3F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00134EA6",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001350B9",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00135A5A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00135D26",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0013679A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0013B58A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0013BC9D",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0013CF18",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0014547A",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00147D80",
+  "note": "pointer from .text 0x0018B91E"
+ },
+ {
+  "start": "0x00154018",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0017DE7B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00187175",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00189153",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0018B42B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001A5F7F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001CAF8D",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001CDAD3",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x001FFDA1",
+  "note": "pointer from .text 0x002080CF"
+ },
+ {
+  "start": "0x002136E8",
+  "note": "pointer from .text 0x00213FBB"
+ },
+ {
+  "start": "0x00213782",
+  "note": "pointer from .text 0x00213F97"
+ },
+ {
+  "start": "0x00220EB5",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00228CCA",
+  "note": "pointer from .text 0x00228E5F"
+ },
+ {
+  "start": "0x0022CC2B",
+  "note": "pointer from .text 0x0022CD55"
+ },
+ {
+  "start": "0x0023DC1B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0023E201",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0023F023",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x002429EA",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00248A50",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C55F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C577",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C58F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C5A7",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C5DE",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024C5F6",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024D638",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0024D7BF",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0025164B",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x002533EB",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x002534FF",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0025802F",
+  "note": "pointer from .text 0x00221286"
+ },
+ {
+  "start": "0x00258178",
+  "note": "pointer from .text 0x001E1305"
+ },
+ {
+  "start": "0x0025818F",
+  "note": "pointer from .text 0x001DFAAC"
+ },
+ {
+  "start": "0x00258CCC",
+  "note": "pointer from .text 0x00257636"
+ },
+ {
+  "start": "0x00258CF0",
+  "note": "pointer from .text 0x00257698"
+ },
+ {
+  "start": "0x00284000",
+  "note": "pointer from .rdata 0x00366C80"
+ },
+ {
+  "start": "0x0029E60A",
+  "note": "pointer from XONLINE 0x002A0C47"
+ },
+ {
+  "start": "0x002A566B",
+  "note": "pointer from XON_RD 0x00475F20"
+ },
+ {
+  "start": "0x002B9468",
+  "note": "pointer from XNET 0x002B9E61"
+ },
+ {
+  "start": "0x002E1440",
+  "note": "pointer from D3DX 0x00268565"
+ },
+ {
+  "start": "0x002E6B50",
+  "note": "pointer from WMVDEC 0x002D1542"
+ },
+ {
+  "start": "0x002ED960",
+  "note": "pointer from WMVDEC 0x002CEA69"
+ },
+ {
+  "start": "0x002EDA10",
+  "note": "pointer from WMVDEC 0x002CEB09"
+ },
+ {
+  "start": "0x002EDF20",
+  "note": "pointer from WMVDEC 0x002D9135"
+ },
+ {
+  "start": "0x002F6E6F",
+  "note": "pointer from .data 0x003AFF24"
+ },
+ {
+  "start": "0x00300EA0",
+  "note": "pointer from BINKDATA 0x0048610C"
+ },
+ {
+  "start": "0x00301E30",
+  "note": "pointer from BINKDATA 0x00486090"
+ },
+ {
+  "start": "0x00302120",
+  "note": "pointer from BINKDATA 0x004861CC"
+ },
+ {
+  "start": "0x00303370",
+  "note": "pointer from BINKDATA 0x00486150"
+ },
+ {
+  "start": "0x003036A0",
+  "note": "pointer from BINKDATA 0x0048629C"
+ },
+ {
+  "start": "0x003037A0",
+  "note": "pointer from BINKDATA 0x0048628C"
+ },
+ {
+  "start": "0x003046E0",
+  "note": "pointer from BINKDATA 0x00486210"
+ },
+ {
+  "start": "0x003049C0",
+  "note": "pointer from BINKDATA 0x0048635C"
+ },
+ {
+  "start": "0x00305C80",
+  "note": "pointer from BINKDATA 0x004862D0"
+ },
+ {
+  "start": "0x00305F60",
+  "note": "pointer from BINKDATA 0x0048641C"
+ },
+ {
+  "start": "0x00306660",
+  "note": "pointer from BINKDATA 0x00486424"
+ },
+ {
+  "start": "0x003069B0",
+  "note": "pointer from BINKDATA 0x004863F4"
+ },
+ {
+  "start": "0x00306DB0",
+  "note": "pointer from BINKDATA 0x00486390"
+ },
+ {
+  "start": "0x003070A0",
+  "note": "pointer from BINKDATA 0x004864EC"
+ },
+ {
+  "start": "0x00307D60",
+  "note": "pointer from BINKDATA 0x00486470"
+ },
+ {
+  "start": "0x00307E00",
+  "note": "pointer from BINKDATA 0x00486460"
+ },
+ {
+  "start": "0x00307EC0",
+  "note": "pointer from BINKDATA 0x00486458"
+ },
+ {
+  "start": "0x00307F60",
+  "note": "pointer from BINKDATA 0x00486230"
+ },
+ {
+  "start": "0x003080A0",
+  "note": "pointer from BINKDATA 0x00486220"
+ },
+ {
+  "start": "0x00308600",
+  "note": "pointer from BINKDATA 0x00486218"
+ },
+ {
+  "start": "0x00308800",
+  "note": "pointer from BINKDATA 0x004860B0"
+ },
+ {
+  "start": "0x003089C0",
+  "note": "pointer from BINKDATA 0x004860A0"
+ },
+ {
+  "start": "0x00308C40",
+  "note": "pointer from BINKDATA 0x004860A8"
+ },
+ {
+  "start": "0x00308F60",
+  "note": "pointer from BINKDATA 0x00486098"
+ },
+ {
+  "start": "0x0031CBA0",
+  "note": "pointer from WMADEC 0x00313A33"
+ },
+ {
+  "start": "0x003244E2",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0032A88C",
+  "note": "pointer from XGRPH 0x0032A780"
+ },
+ {
+  "start": "0x0032D78F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0032D810",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0032D9A6",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x0033C12F",
+  "note": "reached only by a jump from another function"
+ },
+ {
+  "start": "0x00359480",
+  "note": "pointer from XPP 0x0035924C"
+ },
+ {
+  "start": "0x00359CC8",
+  "note": "pointer from XPP 0x003593B0"
+ },
+ {
+  "start": "0x0035A52C",
+  "note": "pointer from XPP 0x00359254"
+ },
+ {
+  "start": "0x0035D41D",
+  "note": "pointer from XPP 0x00359314"
+ },
+ {
+  "start": "0x0035D46F",
+  "note": "pointer from XPP 0x0035935C"
+ },
+ {
+  "start": "0x0035D72A",
+  "note": "pointer from XPP 0x00359374"
+ },
+ {
+  "start": "0x0035DD28",
+  "note": "pointer from XPP 0x00359370"
+ },
+ {
+  "start": "0x0035EA7D",
+  "note": "pointer from XPP 0x003593B4"
+ }
+]

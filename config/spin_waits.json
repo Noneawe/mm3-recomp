@@ -1,0 +1,2 @@
+{"about": "Busy-wait loops lowered to RECOMP_SPIN_WAIT (XDK 5233 D3D8LTCG).", "auto": false, "sites": [
+ {"va": "0x00344AD0", "note": "KickOff (sub_00344AB0): polls bit 16 of 0x100410 until the GPU clears it."}]}
